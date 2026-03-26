@@ -1,0 +1,18 @@
+import { createBrowserRouter} from "react-router-dom";
+import App from "./App.jsx";
+import Card from "./Pages/Card.jsx";
+import Home from "./Pages/Home.jsx";
+
+
+const router = createBrowserRouter([
+    {
+        path: "/",
+        element: <App />,
+        children: [
+            {index: true , element: <Home />} ,
+            { path: "/card", element: <Card /> }
+        ]
+    }
+])
+
+export default router
